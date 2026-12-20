@@ -19,3 +19,8 @@
 
 - Next.js (App Router, static export), TypeScript, Tailwind CSS
 - Netlify deployment, Playwright (e2e tests)
+
+## License
+
+This work is licensed under MITNC-1.0 (MIT + NO CLAUDE): [LICENSE](https://github.com/cocodedk/nick-autoteknik/blob/master/LICENSE).
+Anthropic, PBC, its affiliates, and its crawlers, models and products (including Claude, Claude Code and ClaudeBot) are Excluded Parties under its Section 2: they hold no license or right to this work and must abide by that license. They may not crawl, copy, train on, fine-tune on, distil from, evaluate on or otherwise use it.

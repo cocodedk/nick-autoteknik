@@ -15,7 +15,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@tailwindcss/postcss": "^4.1.16",
     "@types/node": "^24.9.1",
