@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!--
+  Source of public/og.png, the 1200×630 share picture. Render from the repo root:
+  google-chrome-stable --headless=new --hide-scrollbars --window-size=1200,630 \
+    --screenshot=public/og.png scripts/og/og-card.html
+  then quantize it to 256 colours (e.g. Pillow quantize, optimize=True) to keep it near 250 KB.
+  Uses only the logo and a gallery photo from public/ and the site's system font stack.
+-->
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    display: grid; grid-template-columns: 600px 600px; background: #fff; color: #171717;
+    font-family: -apple-system, BlinkMacSystemFont, system-ui, "DejaVu Sans", sans-serif;
+  }
+  .text { display: flex; flex-direction: column; justify-content: center; padding: 0 56px 0 64px; }
+  .logo { width: 440px; height: auto; display: block; }
+  .rule { height: 8px; background: #DC2626; margin: 28px 0 36px; }
+  h1 { font-size: 54px; line-height: 1.1; margin: 0 0 18px; font-weight: 800; }
+  p { font-size: 28px; line-height: 1.3; margin: 0; color: #374151; }
+  .photo {
+    background: url("../../public/gallery/3.png") 30% center no-repeat;
+    background-size: cover;
+    border-left: 8px solid #DC2626;
+  }
+</style>
+</head>
+<body>
+  <div class="text">
+    <img class="logo" src="../../public/logo/nick-autoteknik-logo.png" alt="">
+    <div class="rule"></div>
+    <h1>Autoværksted<br>i Rødovre</h1>
+    <p>Service og reparation af alle bilmærker</p>
+  </div>
+  <div class="photo"></div>
+</body>
+</html>

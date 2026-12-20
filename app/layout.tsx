@@ -4,6 +4,14 @@ import contentData from "@/data/content.da.json";
 
 const { business } = contentData;
 
+// The share picture; its source is scripts/og/og-card.html.
+const OG_IMAGE = {
+  url: "https://nick-autoteknik.dk/og.png",
+  width: 1200,
+  height: 630,
+  alt: "Nick Autoteknik - autoværksted i Rødovre",
+};
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://nick-autoteknik.dk"),
   title: "Nick Autoteknik - Autoværksted i Rødovre",
@@ -31,10 +39,10 @@ export const metadata: Metadata = {
     description: "Professionel bilservice og reparation af alle bilmærker",
     images: [
       {
-        url: "/logo/nick-autoteknik-logo.png",
-        width: 1200,
-        height: 630,
-        alt: "Nick Autoteknik - Autoværksted",
+        url: OG_IMAGE.url,
+        width: OG_IMAGE.width,
+        height: OG_IMAGE.height,
+        alt: OG_IMAGE.alt,
       },
     ],
   },
@@ -44,8 +52,10 @@ export const metadata: Metadata = {
     description: "Professionel bilservice og reparation af alle bilmærker",
     images: [
       {
-        url: "/logo/nick-autoteknik-logo.png",
-        alt: "Nick Autoteknik - Autoværksted",
+        url: OG_IMAGE.url,
+        width: OG_IMAGE.width,
+        height: OG_IMAGE.height,
+        alt: OG_IMAGE.alt,
       },
     ],
   },
